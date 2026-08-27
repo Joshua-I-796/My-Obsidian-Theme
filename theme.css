@@ -1,0 +1,99 @@
+body {
+	--h1-color: #e0def4;
+  	--h2-color: #9ccfd8;
+  	--h3-color: #3e8fb0;
+  	--h4-color: #eb6f92;
+  	--h5-color: #c4a7e7;
+  	--h6-color: #ea9a97;
+
+  	--font-text-theme: SF Mono;
+	--font-interface-theme: SF Pro Display;
+	--font-monospace-theme: SF Mono;
+
+
+
+	--background-modifier-border: var(--color-background-dark);
+	--ribbon-background: var(--color-background);
+
+	--icon-size:	var(--icon-l);
+	--icon-stroke: 1.0px;
+	--icon-color:	var(--color-text);
+	--icon-color-hover: var(--color-iris);
+	--icon-color-active: var(--color-foam);
+	--icon-color-focused: var(--color-love);
+	--icon-opacity: 0.9;
+	--icon-opacity-hover: 1.0;
+	--icon-opacity-active: 1.0;
+	--clickable-icon-radius: 5.0;
+
+	--pill-color: 	var(--color-text);
+	--pill-color-hover: var(--color-iris);
+	--pill-decoration: var(--font-text-theme);
+	--pill-background: var(--color-love);
+	--pill-background-hover: var(--color-rose);
+	--pill-border-color: var(--color-text);
+	--pill-border-color-hover: var(--color-gold);
+	--pill-border-width: --size-4-4;
+	--pill-padding-x: 10px;
+	--pill-padding-y: 10px;
+	--pill-radius: 10px
+}
+
+
+.theme-dark {
+	--background-primary: var(--color-background);
+	--background-primary-alt: var(--color-background-dark);
+	--background-secondary: var(--color-background);
+	--background-secondary-alt: var(--color-background);
+	--text-normal: var(--color-text);
+	--text-accent: var(--color-foam);
+	--text-accent-hover: var(--color-pine);
+	--text-on-accent-inverted: var(--color-pine);
+	--text-faint: var(--color-iris);
+	--text-muted: var(--color-muted);
+	--text-selection: var(--color-highlight-high);
+	--text-highlight-bg: #9ccfd873;
+	--checkbox-size: var(--size-4-6);
+	--checkbox-marker-color: var(--color-text);
+	--checkbox-color: var(--color-pine);
+	--checkbox-color-hover: var(--color-rose);
+	--checkbox-border-color: var(--color-foam);
+	--checkbox-border-color-hover: var(--color-love);
+	--hr-color: #7aa2f7;
+	--hr-thickness: 3px;
+	
+	--color-background: #252728;
+	--color-background-dark: #141414;
+	--color-base: #232136;
+	--color-surface: #2a273f;
+	--color-overlay: #393552;
+	--color-muted: #6e6a86;
+	--color-subtle: #908caa;
+	--color-text: #e0def4;
+	--color-love: #eb6f92;
+	--color-gold: #f6c177;
+	--color-rose: #ea9a97;
+	--color-pine: #3e8fb0;
+	--color-foam: #9ccfd8;
+	--color-iris: #c4a7e7;
+	--color-highlight-low: #2a283e;
+	--color-highlight-med: #44415a;
+	--color-highlight-high: #56526e;
+
+}
+
+.workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
+	display: none;
+}
+
+.menu {
+	padding: var(--size-2-1);
+}
+
+.menu-item {
+	padding: var(--size-4-1) var(--size-4-2);
+}
+
+.menu-separator {
+	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
+}
